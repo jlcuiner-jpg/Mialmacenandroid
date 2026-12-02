@@ -1,0 +1,18 @@
+MI ALMACÉN - ESTADO DEL PROYECTO v5
+
+Implementado en el código:
+- Base de datos SQLite local, sin permisos de Internet.
+- Alta, búsqueda, edición y borrado protegido de artículos.
+- Entradas, salidas y consumos por servicio.
+- Control de existencias y avisos de stock mínimo.
+- Historial consultable de cinco años; los movimientos más antiguos se purgan al abrir la base de datos.
+- Exportación CSV de artículos y movimientos.
+- Guardado de cada movimiento dentro de una transacción para evitar que el stock cambie sin registrar el movimiento.
+
+Pendiente antes de considerar terminado:
+- Compilar con Android SDK y comprobar que el APK se instala.
+- Pruebas funcionales en un teléfono Android.
+- Importación/restauración de copias de seguridad.
+- Revisión final de interfaz y validación de datos.
+
+Este archivo es código fuente; no es un APK ya compilado.

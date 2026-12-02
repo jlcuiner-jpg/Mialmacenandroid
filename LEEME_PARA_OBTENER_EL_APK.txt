@@ -1,0 +1,19 @@
+MI ALMACÉN - PROYECTO ANDROID
+
+Este ZIP contiene el proyecto fuente y un flujo de GitHub Actions para compilar el APK automáticamente en GitHub.
+
+IMPORTANTE:
+- Este ZIP todavía NO es el APK instalable.
+- La compilación requiere subir el contenido del ZIP a un repositorio GitHub.
+- El flujo .github/workflows/build-apk.yml compila app-debug.apk y lo guarda como artefacto.
+
+PASOS ÚNICOS PARA COMPILAR:
+1. En GitHub, crea un repositorio nuevo llamado MiAlmacenAndroid.
+2. Sube TODO el contenido de este ZIP, incluidas las carpetas .github y app, a la raíz del repositorio.
+3. Abre la pestaña Actions.
+4. Selecciona "Construir APK de Mi Almacén".
+5. Pulsa "Run workflow" si no se ha iniciado automáticamente.
+6. Cuando termine en verde, abre la ejecución y descarga el artefacto "Mi-Almacen-APK".
+7. Dentro encontrarás app-debug.apk. Descárgalo en Android y permite la instalación desde esa fuente.
+
+La aplicación guarda los datos en SQLite local en el teléfono. No necesita permisos de Internet.

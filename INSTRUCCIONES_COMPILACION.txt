@@ -1,0 +1,20 @@
+MI ALMACÉN — COMPILACIÓN DEL APK
+
+Este proyecto todavía no contiene un APK. El APK se genera al ejecutar el flujo de GitHub Actions.
+
+REQUISITOS DEL PROYECTO:
+- Android SDK 35 (lo instala el entorno de GitHub Actions de Android Gradle Plugin).
+- Java 17.
+- Gradle 8.9.
+- Proyecto Android con namespace com.mialmacen.app.
+
+PASOS:
+1. Sube el contenido completo del ZIP a la raíz del repositorio GitHub, en la rama main.
+2. Incluye la carpeta oculta .github/workflows/build-apk.yml.
+3. En GitHub abre Actions y selecciona "Construir APK de Mi Almacén".
+4. Pulsa "Run workflow".
+5. Espera a que termine el trabajo Build en verde.
+6. Abre esa ejecución, baja a Artifacts y descarga "Mi-Almacen-APK".
+7. Descomprime el artefacto y encontrarás app-debug.apk.
+
+No se puede afirmar que el APK está listo hasta que esa ejecución termine correctamente y se instale y pruebe en un teléfono Android.
